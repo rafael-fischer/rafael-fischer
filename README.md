@@ -67,7 +67,7 @@ Here is a breakdown of the tools, languages, and platforms I use to build soluti
   <br>
   <ul>
     <li>🎓 <b>Academics:</b> Computer Engineering student at Universidade São Judas Tadeu (Paulista campus), evening program.</li>
-    <li>🎯 <b>Current Goals:</b> Reaching advanced English fluency! 🚀</li>
+    <li>🎯 <b>Current Focus:</b> Bridging ITSM operations and software — automating enterprise service workflows with Python, REST APIs and low-code, and preparing to move from Computer Engineering (USJT) to Information Systems (FIAP) in 2027.</li>
     <li>🖥️ <b>Setup & Hardware:</b> Enthusiast in custom PC building, hardware modding, cable management, and smart setup automation.</li>
     <li>🎮 <b>Hobbies:</b> Gaming on my rig, watching anime (like <i>Jujutsu Kaisen</i>, <i>Bleach</i>, and <i>Naruto</i>), cheering for <b>Flamengo</b> 🔴⚫ and <b>FURIA</b> 🐾, and spending quality time with my 2 dogs! 🐕🐕</li>
   </ul>
